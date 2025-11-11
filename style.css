@@ -1,0 +1,51 @@
+
+    /* Title Section */
+    .contact-title {
+      text-align: center;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+    .contact-subtitle {
+      text-align: center;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    /* Contact Info Boxes */
+    .contact-box {
+      background-color: #2b2b2b;
+      color: #fff;
+      padding: 25px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      height: 100%;
+    }
+    .contact-box i {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #f05454;
+    }
+    .contact-box a {
+      color: #f0f0f0;
+      text-decoration: none;
+    }
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+    .social-icons a {
+      color: #fff;
+      margin-right: 10px;
+      font-size: 18px;
+    }
+    .social-icons a:hover {
+      color: #f05454;
+    }
+    .contact-image img {
+      max-width: 100%;
+      border-radius: 6px;
+      height: 400px;
+    }
+    .row{
+      margin: 10px;
+    }
+ 
